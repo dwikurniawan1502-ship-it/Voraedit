@@ -1,0 +1,8 @@
+{
+  "name": "VORACUT AI STUDIO",
+  "description": "Aplikasi pembuatan dan pengeditan video profesional berbasis AI dengan Text-to-Speech konsisten, Auto Edit AI, Auto Caption Bahasa Indonesia, Audio Library, dan Timeline Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
